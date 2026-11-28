@@ -76,6 +76,7 @@ LiveCATure is a small Windows app that translates whatever text is inside a regi
 ## 알아둘 점
 
 - Windows 10 / 11용입니다.
+- 게임은 **테두리 없는 창 모드(전체 창 모드)**로 두세요. 독점 전체화면에서는 번역 창이 게임 위에 보이지 않습니다.
 - 로컬 AI 모델은 약 2~8GB를 내려받습니다. 그래픽 메모리 6GB 이상을 권장합니다.
 - 내 계정·API 엔진을 쓰면 영역의 화면이 해당 서비스로 전송됩니다.
 - 번역 품질과 속도는 고른 엔진과 모델에 따라 다릅니다.
