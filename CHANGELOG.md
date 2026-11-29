@@ -2,6 +2,11 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 2.3.2 - 2026-11-29
+
+- Fixed choppy settings animations: sections now open and close instantly instead of animating their height, and the settings and setup windows no longer fade. Those effects forced the whole window to be redrawn many times per second.
+- The settings and setup windows are no longer semi-transparent layers, which makes everything inside them respond faster.
+
 ## 2.3.1 - 2026-11-29
 
 - Text section: added bold, letter spacing and line spacing, with a live preview. They apply to the result popup, the overlay, the main window and history bubbles.
