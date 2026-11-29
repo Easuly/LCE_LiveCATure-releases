@@ -33,6 +33,12 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 <!-- whatsnew:start -->
 ## What's new
 
+### 3.0.1 - 2026-11-29
+
+- The new settings screen now reads the screen at its real resolution, so the Glass and Acrylic backdrop lines up on displays scaled above 100%.
+- Values the settings page sends back are checked more strictly before they are saved.
+- build.bat bundles the new settings screen as well.
+
 ### 3.0.0 - 2026-11-29
 
 - New settings screen drawn with web technology (WebView2): a grid of nine tiles, three per row. Pressing a tile makes it grow into its page; back shrinks it again. If the new screen cannot open, the classic settings window opens instead, and it can be turned off under App.
@@ -47,11 +53,6 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 
 - Fixed choppy settings animations: sections now open and close instantly instead of animating their height, and the settings and setup windows no longer fade. Those effects forced the whole window to be redrawn many times per second.
 - The settings and setup windows are no longer semi-transparent layers, which makes everything inside them respond faster.
-
-### 2.3.1 - 2026-11-29
-
-- Text section: added bold, letter spacing and line spacing, with a live preview. They apply to the result popup, the overlay, the main window and history bubbles.
-- Copying a result still gives the plain text, without the spacing characters.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->

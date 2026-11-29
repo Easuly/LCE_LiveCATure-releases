@@ -2,6 +2,12 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 3.0.1 - 2026-11-29
+
+- The new settings screen now reads the screen at its real resolution, so the Glass and Acrylic backdrop lines up on displays scaled above 100%.
+- Values the settings page sends back are checked more strictly before they are saved.
+- build.bat bundles the new settings screen as well.
+
 ## 3.0.0 - 2026-11-29
 
 - New settings screen drawn with web technology (WebView2): a grid of nine tiles, three per row. Pressing a tile makes it grow into its page; back shrinks it again. If the new screen cannot open, the classic settings window opens instead, and it can be turned off under App.
