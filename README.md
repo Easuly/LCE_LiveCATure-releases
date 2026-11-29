@@ -33,6 +33,11 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 <!-- whatsnew:start -->
 ## What's new
 
+### 2.3.1 - 2026-11-29
+
+- Text section: added bold, letter spacing and line spacing, with a live preview. They apply to the result popup, the overlay, the main window and history bubbles.
+- Copying a result still gives the plain text, without the spacing characters.
+
 ### 2.3.0 - 2026-11-29
 
 - Settings is a true accordion: opening one section closes the others.
@@ -44,13 +49,6 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 - Import from address: for Fandom and other MediaWiki sites the app now asks the wiki's own API for the pages in its Characters category instead of loading the web page, which those sites refuse (HTTP 403).
 - New "Import from copied text": copy a character page in your browser (Ctrl+A, Ctrl+C) and the AI fills the character list from the clipboard. Works for sites that block the app.
 - A blocked site now shows what to do next instead of a raw error.
-
-### 2.2.0 - 2026-11-29
-
-- Settings is now one screen with no tabs: Basic is open, and Engine, Hotkeys & app, Advanced and Features are collapsible sections that expand in place. The window scrolls when several are open.
-- The Engine section header shows the current engine and model at a glance.
-- The glossary and the character editor still open as pages from Basic.
-- Scrolling the settings screen no longer changes a drop-down that happens to be under the pointer.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->

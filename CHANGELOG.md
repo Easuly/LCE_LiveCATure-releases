@@ -2,6 +2,11 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 2.3.1 - 2026-11-29
+
+- Text section: added bold, letter spacing and line spacing, with a live preview. They apply to the result popup, the overlay, the main window and history bubbles.
+- Copying a result still gives the plain text, without the spacing characters.
+
 ## 2.3.0 - 2026-11-29
 
 - Settings is a true accordion: opening one section closes the others.
