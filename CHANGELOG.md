@@ -2,6 +2,11 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 3.2.1 - 2026-11-29
+
+- Fixed the app window freezing ("Not responding"): the window is no longer driven from a background thread, the backdrop is no longer re-positioned on every frame, and the desktop snapshot is skipped for the Solid style.
+- The classic main window is never shown any more. If the app window closes unexpectedly it restarts by itself; the "Use the new screens" switch is gone.
+
 ## 3.2.0 - 2026-11-29
 
 - Visual novel preset: the speaker's name is read apart from the dialogue and shown on its own line above it, in the accent color.

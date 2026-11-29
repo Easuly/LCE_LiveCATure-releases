@@ -40,6 +40,11 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 <!-- whatsnew:start -->
 ## What's new
 
+### 3.2.1 - 2026-11-29
+
+- Fixed the app window freezing ("Not responding"): the window is no longer driven from a background thread, the backdrop is no longer re-positioned on every frame, and the desktop snapshot is skipped for the Solid style.
+- The classic main window is never shown any more. If the app window closes unexpectedly it restarts by itself; the "Use the new screens" switch is gone.
+
 ### 3.2.0 - 2026-11-29
 
 - Visual novel preset: the speaker's name is read apart from the dialogue and shown on its own line above it, in the accent color.
@@ -50,11 +55,6 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 ### 3.1.3 - 2026-11-29
 
 - The progress screen is back in the new window: it shows while a new version downloads and while the first-run setup installs the local engine and model, with a cancel button for the install.
-
-### 3.1.2 - 2026-11-29
-
-- All nine Settings tiles now fit on one screen without scrolling.
-- README shows the main screen and Settings.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->
