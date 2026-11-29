@@ -33,6 +33,17 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 <!-- whatsnew:start -->
 ## What's new
 
+### 2.1.0 - 2026-11-29
+
+- Settings: fewer tab switches. The Basic tab now also holds the instruction preset, extra instructions and, when Work profiles is on, the profile selector. The glossary and the character editor open as pages from Basic, with a back button.
+- Character dictionary: separate fields for age, gender, species, looks, personality, speech and notes, all used in the translation prompt. Old character notes are kept under notes.
+- Character list restyled as a card with rounded, highlighted rows and a count.
+- Find characters by work title: looks the work up on Wikipedia (Korean, Japanese, English) and lets the AI fill in the character list. Import from address does the same for any page you paste, such as a Fandom wiki.
+- "Fill with AI" fills the fields from your rough notes.
+- Saving a character whose name changed asks whether to overwrite or save as a new character.
+- Hint: an empty translated name shows the original name as is.
+- Profile dialogs now use the app's own dark dialogs.
+
 ### 2.0.0 - 2026-11-29
 
 - Interface language: English or Korean. Asked once on first run, before setup; changeable in Settings > Features (applies after restart).
@@ -51,10 +62,6 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 - The local model is loaded while you are still dragging the region (quick translate) or pressing Start, so the first translation does not wait for the model to load.
 - Recent history is shown as rounded bubbles. Click a bubble to copy it.
 - Review fix: the history list is rebuilt only when it changes, not on every streamed chunk.
-
-### 1.8.1 - 2026-11-29
-
-- Visual novel preset rewritten for localization-quality output: lines should sound like real people talking, with free translation of intent and subtext, and idioms, jokes and wordplay replaced by expressions that land the same way in the target language. Distinct, consistent character voices.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->
