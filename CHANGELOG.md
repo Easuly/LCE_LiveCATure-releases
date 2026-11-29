@@ -2,6 +2,13 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 3.2.0 - 2026-11-29
+
+- Visual novel preset: the speaker's name is read apart from the dialogue and shown on its own line above it, in the accent color.
+- Bold and italic text on screen is carried over to the translation. Turn it off under Settings > Text > "Follow bold and italic".
+- The leftover `LiveCATure.exe.old` from an update is now removed reliably (the app keeps retrying for two minutes after start instead of trying once).
+- History, copy and the log file always get plain text without style marks.
+
 ## 3.1.3 - 2026-11-29
 
 - The progress screen is back in the new window: it shows while a new version downloads and while the first-run setup installs the local engine and model, with a cancel button for the install.
