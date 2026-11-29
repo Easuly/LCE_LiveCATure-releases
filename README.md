@@ -28,6 +28,30 @@ LiveCATure is a small Windows app that translates whatever text is inside a regi
 
 ---
 
+<!-- whatsnew:start -->
+## What's new
+
+### 1.7.6 - 2026-11-29
+
+- Added this changelog. Release notes on GitHub are now generated from it, in English.
+- README: added a "What's new" section that links here.
+
+### 1.7.5 - 2026-11-29
+
+- Main window now has a maximum size (1180 x 800, scaled with display scaling).
+- Fixed: the acrylic backdrop was recomputed on every streamed text chunk during live translation. It is now refreshed at most every 0.6 s.
+- Fixed: a heavy window-style check ran on every resize event of the main window.
+- Fixed: double-clicking the retranslate button closed the result popup when "click to close" was off.
+
+### 1.7.4 - 2026-11-29
+
+- Main window can no longer be maximized (button, title-bar double-click and Win+Up).
+
+Full history: [CHANGELOG.md](CHANGELOG.md)
+<!-- whatsnew:end -->
+
+---
+
 ## 내려받기
 
 **[LiveCATure.exe 최신 버전](https://github.com/Easuly/LCE_LiveCATure-releases/releases/latest)** 을 받아 더블클릭하면 됩니다.

@@ -1,0 +1,110 @@
+# Changelog
+
+All notable changes to LiveCATure. Newest first.
+
+## 1.7.6 - 2026-11-29
+
+- Added this changelog. Release notes on GitHub are now generated from it, in English.
+- README: added a "What's new" section that links here.
+
+## 1.7.5 - 2026-11-29
+
+- Main window now has a maximum size (1180 x 800, scaled with display scaling).
+- Fixed: the acrylic backdrop was recomputed on every streamed text chunk during live translation. It is now refreshed at most every 0.6 s.
+- Fixed: a heavy window-style check ran on every resize event of the main window.
+- Fixed: double-clicking the retranslate button closed the result popup when "click to close" was off.
+
+## 1.7.4 - 2026-11-29
+
+- Main window can no longer be maximized (button, title-bar double-click and Win+Up).
+
+## 1.7.3 - 2026-11-29
+
+- Acrylic result popup: the screen behind the popup is blurred, tinted and grained. Recomputed when the popup is moved.
+- The result popup is now drawn on a single canvas.
+- Requests the Windows 11 acrylic backdrop for title bars.
+- New setting: Advanced > Screen > acrylic effect on/off.
+
+## 1.7.2 - 2026-11-29
+
+- Onboarding and Settings > Engine now explain each engine type: the setup flow and how usage is consumed (local AI, your own account, API key).
+- Smooth transitions: windows fade in, the result popup slides out from the region and fades out on close.
+- The region frame pulses when a translation starts and the popup border glows when the result arrives.
+- Onboarding step indicator is now a connected, animated line.
+- New setting: Advanced > Screen > animations on/off.
+
+## 1.7.1 - 2026-11-29
+
+- New app icon.
+
+## 1.7.0 - 2026-11-29
+
+- One result window style: the "separate window" output mode now uses the same borderless popup as quick translate (source line and retranslate button included).
+- Result popup, overlay and region frame are re-raised to the top every 2 s so they stay above borderless-fullscreen games. Exclusive fullscreen is not supported by Windows.
+- Removed the "separate window always on top" setting (always on).
+
+## 1.6.9 - 2026-11-29
+
+- Retranslate button at the bottom right of the result popup: translates the same region again.
+- New app icon.
+
+## 1.6.8 - 2026-11-29
+
+- Drag inside the region box to move it. Plain clicks are passed through to the program underneath. Can be turned off in Advanced.
+- Click the region tab to hide the box for the current translation only.
+- Line breaks are recognized: separate lines, speakers and list items stay on their own lines. New setting to keep the screen's line breaks exactly.
+- Timing and token details under the result are hidden by default. Turn on Advanced > debug info to see them.
+- The help line under the result can be turned off.
+- Fixed: Settings crashed when an API-key engine was selected (regression in 1.6.6).
+
+## 1.6.7 - 2026-11-29
+
+- Settings reorganized by how often things are used: Basic, Engine, Glossary & instructions, Hotkeys & app, Advanced (6 tabs to 5).
+- Settings reopens on the last tab used, Ctrl+Tab switches tabs, and engine problems open the Engine tab directly.
+
+## 1.6.6 - 2026-11-29
+
+- Local models switched to the non-thinking `-instruct` variants. The previous default spent its whole output budget on reasoning, returning empty results after about 17 s.
+- Existing settings are migrated to the new model names automatically.
+- Clear error message when a model only "thinks" and never answers.
+
+## 1.6.5 - 2026-11-29
+
+- New setting: close the result popup by click or by double-click.
+
+## 1.6.4 - 2026-11-29
+
+- Faster local translation: streamed output, smaller context, plain-text mode when the source text is not shown.
+- Better recognition of small regions: short strips are upscaled and padded before being sent to the model.
+- When no text is found, the popup shows the image that was sent to the model.
+
+## 1.6.3 - 2026-11-29
+
+- Region frame: a faint border shows the translation region and can be resized by dragging its edges.
+- The Region button always re-selects the region.
+- OpenAI API models updated, each with a one-line strength and an estimated cost per call.
+- Handles empty translations instead of showing a blank result.
+
+## 1.6.2 - 2026-11-29
+
+- Faster local translation.
+- The result popup can be dragged.
+- Wider language selectors.
+- New setting: include LiveCATure windows in screen capture and recordings.
+
+## 1.6.1 - 2026-11-29
+
+- Removed read-aloud and source pronunciation.
+
+## 1.6.0 - 2026-11-28
+
+- LiveCATure downloads and manages the local AI engine itself. No separate installer; only the needed components are fetched.
+- One-click install of engine and model, with a blurred blocking overlay and a progress bar.
+- First-run onboarding in three steps, tray icon, model recommendation based on the graphics card.
+
+## 1.5.0 - 2026-11-28
+
+- First upload: screen-region translator for Windows.
+- Engines: local AI, your own Claude / ChatGPT / Gemini account, or an API key.
+- Quick translate hotkey, live mode, glossary, region presets, translation log, customizable hotkeys, window follow, two-stage translation, rate limit.
+- Self-update on launch from GitHub Releases.
