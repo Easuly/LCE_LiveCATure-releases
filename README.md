@@ -33,6 +33,11 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 <!-- whatsnew:start -->
 ## What's new
 
+### 3.0.2 - 2026-11-29
+
+- When the new settings screen cannot open, the status line now says why, and the full error goes to error.log.
+- Scroll bars are hidden everywhere; the mouse wheel still scrolls.
+
 ### 3.0.1 - 2026-11-29
 
 - The new settings screen now reads the screen at its real resolution, so the Glass and Acrylic backdrop lines up on displays scaled above 100%.
@@ -48,11 +53,6 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 - First run now asks for language, theme and window style in one dialog.
 - One-click install, connection test, sign-in and the character dictionary still live in the classic settings window, opened from the Engine and Glossary tiles.
 - The build now checks that the new screen's components are bundled before a release is published.
-
-### 2.3.2 - 2026-11-29
-
-- Fixed choppy settings animations: sections now open and close instantly instead of animating their height, and the settings and setup windows no longer fade. Those effects forced the whole window to be redrawn many times per second.
-- The settings and setup windows are no longer semi-transparent layers, which makes everything inside them respond faster.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->

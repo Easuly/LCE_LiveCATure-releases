@@ -2,6 +2,11 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 3.0.2 - 2026-11-29
+
+- When the new settings screen cannot open, the status line now says why, and the full error goes to error.log.
+- Scroll bars are hidden everywhere; the mouse wheel still scrolls.
+
 ## 3.0.1 - 2026-11-29
 
 - The new settings screen now reads the screen at its real resolution, so the Glass and Acrylic backdrop lines up on displays scaled above 100%.
