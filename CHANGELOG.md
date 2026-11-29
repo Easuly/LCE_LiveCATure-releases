@@ -2,6 +2,10 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 3.1.3 - 2026-11-29
+
+- The progress screen is back in the new window: it shows while a new version downloads and while the first-run setup installs the local engine and model, with a cancel button for the install.
+
 ## 3.1.2 - 2026-11-29
 
 - All nine Settings tiles now fit on one screen without scrolling.

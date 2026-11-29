@@ -40,6 +40,10 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 <!-- whatsnew:start -->
 ## What's new
 
+### 3.1.3 - 2026-11-29
+
+- The progress screen is back in the new window: it shows while a new version downloads and while the first-run setup installs the local engine and model, with a cancel button for the install.
+
 ### 3.1.2 - 2026-11-29
 
 - All nine Settings tiles now fit on one screen without scrolling.
@@ -48,15 +52,6 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 ### 3.1.1 - 2026-11-29
 
 - Fixed the Engine and Glossary tiles in Settings not opening.
-
-### 3.1.0 - 2026-11-29
-
-- The whole app window is now drawn with web technology, not only Settings: the main screen, Settings and the first-run setup share one window with the same Glass / Acrylic / Solid look and the three themes.
-- Main screen: three large buttons (Quick translate, Start/Stop, Select region), target language, copy, the latest result and recent translations as bubbles. Click a bubble to copy it.
-- First-run setup starts with language, theme and window style. The window itself changes as you pick, and "Use this look" confirms it.
-- Theme, window style and UI language now apply as soon as you save, without a restart.
-- A small splash shows while the window loads. If the new window cannot start, the classic window opens instead.
-- Still classic windows for now: one-click install and sign-in for engines, connection test, work profiles and the character dictionary, the result popup and the region box.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->
