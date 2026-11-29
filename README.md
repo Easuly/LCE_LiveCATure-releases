@@ -33,6 +33,12 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 <!-- whatsnew:start -->
 ## What's new
 
+### 2.3.0 - 2026-11-29
+
+- Settings is a true accordion: opening one section closes the others.
+- Sections open and close with a smooth height animation, the view scrolls to the opened section, headers fade on hover, and switching to the glossary or character page fades in.
+- Font settings (font, size, preview) moved out of Basic into their own Text section.
+
 ### 2.2.1 - 2026-11-29
 
 - Import from address: for Fandom and other MediaWiki sites the app now asks the wiki's own API for the pages in its Characters category instead of loading the web page, which those sites refuse (HTTP 403).
@@ -45,17 +51,6 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 - The Engine section header shows the current engine and model at a glance.
 - The glossary and the character editor still open as pages from Basic.
 - Scrolling the settings screen no longer changes a drop-down that happens to be under the pointer.
-
-### 2.1.0 - 2026-11-29
-
-- Settings: fewer tab switches. The Basic tab now also holds the instruction preset, extra instructions and, when Work profiles is on, the profile selector. The glossary and the character editor open as pages from Basic, with a back button.
-- Character dictionary: separate fields for age, gender, species, looks, personality, speech and notes, all used in the translation prompt. Old character notes are kept under notes.
-- Character list restyled as a card with rounded, highlighted rows and a count.
-- Find characters by work title: looks the work up on Wikipedia (Korean, Japanese, English) and lets the AI fill in the character list. Import from address does the same for any page you paste, such as a Fandom wiki.
-- "Fill with AI" fills the fields from your rough notes.
-- Saving a character whose name changed asks whether to overwrite or save as a new character.
-- Hint: an empty translated name shows the original name as is.
-- Profile dialogs now use the app's own dark dialogs.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->

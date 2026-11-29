@@ -2,6 +2,12 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 2.3.0 - 2026-11-29
+
+- Settings is a true accordion: opening one section closes the others.
+- Sections open and close with a smooth height animation, the view scrolls to the opened section, headers fade on hover, and switching to the glossary or character page fades in.
+- Font settings (font, size, preview) moved out of Basic into their own Text section.
+
 ## 2.2.1 - 2026-11-29
 
 - Import from address: for Fandom and other MediaWiki sites the app now asks the wiki's own API for the pages in its Characters category instead of loading the web page, which those sites refuse (HTTP 403).
