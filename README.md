@@ -31,6 +31,15 @@ LiveCATure is a small Windows app that translates whatever text is inside a regi
 <!-- whatsnew:start -->
 ## What's new
 
+### 1.9.0 - 2026-11-29
+
+- Per-model tuning for local AI: Qwen3-VL and Gemma 3 now get their own sampling settings and image preparation (Gemma images are fitted to its fixed 896 x 896 input without distortion; Qwen image size scales with the model size).
+- Automatic hybrid for Gemma models: an installed Qwen model reads the text and Gemma writes the translation. Can be turned off in Advanced.
+- Result cache: a screen or text that was already translated with the same settings is shown instantly, for every engine. The retranslate button bypasses the cache.
+- The local model is loaded while you are still dragging the region (quick translate) or pressing Start, so the first translation does not wait for the model to load.
+- Recent history is shown as rounded bubbles. Click a bubble to copy it.
+- Review fix: the history list is rebuilt only when it changes, not on every streamed chunk.
+
 ### 1.8.1 - 2026-11-29
 
 - Visual novel preset rewritten for localization-quality output: lines should sound like real people talking, with free translation of intent and subtext, and idioms, jokes and wordplay replaced by expressions that land the same way in the target language. Distinct, consistent character voices.
@@ -38,12 +47,6 @@ LiveCATure is a small Windows app that translates whatever text is inside a regi
 ### 1.8.0 - 2026-11-29
 
 - The preset glossary block now follows the target language automatically: it is added when the target becomes Korean and removed when it becomes another language, whether the language is changed in Settings or in the main window. Edits inside the block are kept as long as the block stays.
-
-### 1.7.9 - 2026-11-29
-
-- Instruction presets in Settings > Glossary & instructions: General, Visual novel, Game (UI/RPG), Film & TV subtitles, Novel, Manga, Chat & streams, Documents & technical.
-- Each preset adds content-specific translation instructions; your own extra instructions are appended to it.
-- Picking a preset fills the glossary with matching default terms (Korean target only) in a marked block. Your own glossary lines are kept.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->
