@@ -2,6 +2,16 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 2.0.0 - 2026-11-29
+
+- Interface language: English or Korean. Asked once on first run, before setup; changeable in Settings > Features (applies after restart).
+- Setup now starts with "What will you translate?" (General, Visual novel, Other) and applies the matching instruction preset right away.
+- Work profiles (optional tab): each work keeps its own preset, extra instructions, glossary, region, style, languages and character dictionary. Pick a profile and save to switch everything at once.
+- Character dictionary: per-character original name, translated name and a voice sheet. Jot down rough notes and "Tidy with AI" turns them into a sheet; lines are then translated in that character's voice when the speaker is visible. Name pairs are added to the glossary automatically.
+- Features tab in Settings: turn optional tabs on or off. Choosing the Visual novel preset offers to turn on Work profiles, once.
+- Terms of Use added (TERMS.md), linked from setup and from Settings > Hotkeys & app.
+- Result cache now also keys on the character dictionary.
+
 ## 1.9.0 - 2026-11-29
 
 - Per-model tuning for local AI: Qwen3-VL and Gemma 3 now get their own sampling settings and image preparation (Gemma images are fitted to its fixed 896 x 896 input without distortion; Qwen image size scales with the model size).

@@ -26,10 +26,22 @@ LiveCATure is a small Windows app that translates whatever text is inside a regi
 
 **[Download the latest LiveCATure.exe](https://github.com/Easuly/LCE_LiveCATure-releases/releases/latest)**
 
+By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is available in English and Korean.
+
 ---
 
 <!-- whatsnew:start -->
 ## What's new
+
+### 2.0.0 - 2026-11-29
+
+- Interface language: English or Korean. Asked once on first run, before setup; changeable in Settings > Features (applies after restart).
+- Setup now starts with "What will you translate?" (General, Visual novel, Other) and applies the matching instruction preset right away.
+- Work profiles (optional tab): each work keeps its own preset, extra instructions, glossary, region, style, languages and character dictionary. Pick a profile and save to switch everything at once.
+- Character dictionary: per-character original name, translated name and a voice sheet. Jot down rough notes and "Tidy with AI" turns them into a sheet; lines are then translated in that character's voice when the speaker is visible. Name pairs are added to the glossary automatically.
+- Features tab in Settings: turn optional tabs on or off. Choosing the Visual novel preset offers to turn on Work profiles, once.
+- Terms of Use added (TERMS.md), linked from setup and from Settings > Hotkeys & app.
+- Result cache now also keys on the character dictionary.
 
 ### 1.9.0 - 2026-11-29
 
@@ -43,10 +55,6 @@ LiveCATure is a small Windows app that translates whatever text is inside a regi
 ### 1.8.1 - 2026-11-29
 
 - Visual novel preset rewritten for localization-quality output: lines should sound like real people talking, with free translation of intent and subtext, and idioms, jokes and wordplay replaced by expressions that land the same way in the target language. Distinct, consistent character voices.
-
-### 1.8.0 - 2026-11-29
-
-- The preset glossary block now follows the target language automatically: it is added when the target becomes Korean and removed when it becomes another language, whether the language is changed in Settings or in the main window. Edits inside the block are kept as long as the block stays.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->
@@ -95,6 +103,9 @@ Full history: [CHANGELOG.md](CHANGELOG.md)
 - **프리셋**: 자주 쓰는 영역을 저장해 두고 불러옵니다.
 - **창 따라가기**: 프로그램 창을 옮겨도 영역이 따라갑니다.
 - **단축키**: 게임 중에도 동작하고, 원하는 키로 바꿀 수 있습니다.
+- **지시 프리셋**: 일반, 비주얼 노벨, 게임, 영화·드라마 자막, 소설, 만화, 채팅, 문서. 고르면 맞는 번역 지시와 기본 용어가 적용됩니다.
+- **작품 프로필 · 인물 사전**: 작품마다 용어, 영역, 설정을 따로 저장하고 한 번에 전환합니다. 인물의 성격과 말투를 대충 적으면 AI가 정리해 주고, 그 인물의 대사를 그 말투로 번역합니다.
+- **화면 언어**: 한국어, English.
 - **트레이 상주**: 창을 닫아도 시계 옆에 남아 단축키로 바로 번역합니다.
 - **번역 기록**: 날짜별 텍스트 파일로 저장할 수 있습니다.
 
@@ -105,3 +116,4 @@ Full history: [CHANGELOG.md](CHANGELOG.md)
 - 로컬 AI 모델은 약 2~8GB를 내려받습니다. 그래픽 메모리 6GB 이상을 권장합니다.
 - 내 계정·API 엔진을 쓰면 영역의 화면이 해당 서비스로 전송됩니다.
 - 번역 품질과 속도는 고른 엔진과 모델에 따라 다릅니다.
+- 사용하면 [이용약관](TERMS.md)에 동의한 것으로 봅니다. 번역하는 내용과 그 이용에 대한 책임은 사용자에게 있습니다.
