@@ -2,6 +2,10 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 1.8.0 - 2026-11-29
+
+- The preset glossary block now follows the target language automatically: it is added when the target becomes Korean and removed when it becomes another language, whether the language is changed in Settings or in the main window. Edits inside the block are kept as long as the block stays.
+
 ## 1.7.9 - 2026-11-29
 
 - Instruction presets in Settings > Glossary & instructions: General, Visual novel, Game (UI/RPG), Film & TV subtitles, Novel, Manga, Chat & streams, Documents & technical.
