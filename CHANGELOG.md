@@ -2,6 +2,16 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 3.0.0 - 2026-11-29
+
+- New settings screen drawn with web technology (WebView2): a grid of nine tiles, three per row. Pressing a tile makes it grow into its page; back shrinks it again. If the new screen cannot open, the classic settings window opens instead, and it can be turned off under App.
+- Themes: Perfect dark, Dark and Light, in Discord-style colors. The rest of the app follows the theme after a restart.
+- Window styles: Glass (liquid refraction), Acrylic (blur) and Solid.
+- Opacity is set separately for each theme.
+- First run now asks for language, theme and window style in one dialog.
+- One-click install, connection test, sign-in and the character dictionary still live in the classic settings window, opened from the Engine and Glossary tiles.
+- The build now checks that the new screen's components are bundled before a release is published.
+
 ## 2.3.2 - 2026-11-29
 
 - Fixed choppy settings animations: sections now open and close instantly instead of animating their height, and the settings and setup windows no longer fade. Those effects forced the whole window to be redrawn many times per second.
