@@ -33,6 +33,15 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 <!-- whatsnew:start -->
 ## What's new
 
+### 3.1.0 - 2026-11-29
+
+- The whole app window is now drawn with web technology, not only Settings: the main screen, Settings and the first-run setup share one window with the same Glass / Acrylic / Solid look and the three themes.
+- Main screen: three large buttons (Quick translate, Start/Stop, Select region), target language, copy, the latest result and recent translations as bubbles. Click a bubble to copy it.
+- First-run setup starts with language, theme and window style. The window itself changes as you pick, and "Use this look" confirms it.
+- Theme, window style and UI language now apply as soon as you save, without a restart.
+- A small splash shows while the window loads. If the new window cannot start, the classic window opens instead.
+- Still classic windows for now: one-click install and sign-in for engines, connection test, work profiles and the character dictionary, the result popup and the region box.
+
 ### 3.0.2 - 2026-11-29
 
 - When the new settings screen cannot open, the status line now says why, and the full error goes to error.log.
@@ -43,16 +52,6 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 - The new settings screen now reads the screen at its real resolution, so the Glass and Acrylic backdrop lines up on displays scaled above 100%.
 - Values the settings page sends back are checked more strictly before they are saved.
 - build.bat bundles the new settings screen as well.
-
-### 3.0.0 - 2026-11-29
-
-- New settings screen drawn with web technology (WebView2): a grid of nine tiles, three per row. Pressing a tile makes it grow into its page; back shrinks it again. If the new screen cannot open, the classic settings window opens instead, and it can be turned off under App.
-- Themes: Perfect dark, Dark and Light, in Discord-style colors. The rest of the app follows the theme after a restart.
-- Window styles: Glass (liquid refraction), Acrylic (blur) and Solid.
-- Opacity is set separately for each theme.
-- First run now asks for language, theme and window style in one dialog.
-- One-click install, connection test, sign-in and the character dictionary still live in the classic settings window, opened from the Engine and Glossary tiles.
-- The build now checks that the new screen's components are bundled before a release is published.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->

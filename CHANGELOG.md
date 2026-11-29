@@ -2,6 +2,15 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 3.1.0 - 2026-11-29
+
+- The whole app window is now drawn with web technology, not only Settings: the main screen, Settings and the first-run setup share one window with the same Glass / Acrylic / Solid look and the three themes.
+- Main screen: three large buttons (Quick translate, Start/Stop, Select region), target language, copy, the latest result and recent translations as bubbles. Click a bubble to copy it.
+- First-run setup starts with language, theme and window style. The window itself changes as you pick, and "Use this look" confirms it.
+- Theme, window style and UI language now apply as soon as you save, without a restart.
+- A small splash shows while the window loads. If the new window cannot start, the classic window opens instead.
+- Still classic windows for now: one-click install and sign-in for engines, connection test, work profiles and the character dictionary, the result popup and the region box.
+
 ## 3.0.2 - 2026-11-29
 
 - When the new settings screen cannot open, the status line now says why, and the full error goes to error.log.
