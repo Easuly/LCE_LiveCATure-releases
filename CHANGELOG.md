@@ -2,6 +2,13 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 2.2.0 - 2026-11-29
+
+- Settings is now one screen with no tabs: Basic is open, and Engine, Hotkeys & app, Advanced and Features are collapsible sections that expand in place. The window scrolls when several are open.
+- The Engine section header shows the current engine and model at a glance.
+- The glossary and the character editor still open as pages from Basic.
+- Scrolling the settings screen no longer changes a drop-down that happens to be under the pointer.
+
 ## 2.1.0 - 2026-11-29
 
 - Settings: fewer tab switches. The Basic tab now also holds the instruction preset, extra instructions and, when Work profiles is on, the profile selector. The glossary and the character editor open as pages from Basic, with a back button.

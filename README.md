@@ -33,6 +33,13 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 <!-- whatsnew:start -->
 ## What's new
 
+### 2.2.0 - 2026-11-29
+
+- Settings is now one screen with no tabs: Basic is open, and Engine, Hotkeys & app, Advanced and Features are collapsible sections that expand in place. The window scrolls when several are open.
+- The Engine section header shows the current engine and model at a glance.
+- The glossary and the character editor still open as pages from Basic.
+- Scrolling the settings screen no longer changes a drop-down that happens to be under the pointer.
+
 ### 2.1.0 - 2026-11-29
 
 - Settings: fewer tab switches. The Basic tab now also holds the instruction preset, extra instructions and, when Work profiles is on, the profile selector. The glossary and the character editor open as pages from Basic, with a back button.
@@ -53,15 +60,6 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 - Features tab in Settings: turn optional tabs on or off. Choosing the Visual novel preset offers to turn on Work profiles, once.
 - Terms of Use added (TERMS.md), linked from setup and from Settings > Hotkeys & app.
 - Result cache now also keys on the character dictionary.
-
-### 1.9.0 - 2026-11-29
-
-- Per-model tuning for local AI: Qwen3-VL and Gemma 3 now get their own sampling settings and image preparation (Gemma images are fitted to its fixed 896 x 896 input without distortion; Qwen image size scales with the model size).
-- Automatic hybrid for Gemma models: an installed Qwen model reads the text and Gemma writes the translation. Can be turned off in Advanced.
-- Result cache: a screen or text that was already translated with the same settings is shown instantly, for every engine. The retranslate button bypasses the cache.
-- The local model is loaded while you are still dragging the region (quick translate) or pressing Start, so the first translation does not wait for the model to load.
-- Recent history is shown as rounded bubbles. Click a bubble to copy it.
-- Review fix: the history list is rebuilt only when it changes, not on every streamed chunk.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->
