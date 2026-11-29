@@ -2,6 +2,10 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 1.7.8 - 2026-11-29
+
+- After a self-update, LiveCATure asks Windows to refresh its icon cache so a changed app icon shows up without a restart.
+
 ## 1.7.7 - 2026-11-29
 
 - Quick translate: the previously set region box is hidden while the quick-translate result is on screen, and comes back when the result is closed.
