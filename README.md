@@ -33,6 +33,12 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 <!-- whatsnew:start -->
 ## What's new
 
+### 2.2.1 - 2026-11-29
+
+- Import from address: for Fandom and other MediaWiki sites the app now asks the wiki's own API for the pages in its Characters category instead of loading the web page, which those sites refuse (HTTP 403).
+- New "Import from copied text": copy a character page in your browser (Ctrl+A, Ctrl+C) and the AI fills the character list from the clipboard. Works for sites that block the app.
+- A blocked site now shows what to do next instead of a raw error.
+
 ### 2.2.0 - 2026-11-29
 
 - Settings is now one screen with no tabs: Basic is open, and Engine, Hotkeys & app, Advanced and Features are collapsible sections that expand in place. The window scrolls when several are open.
@@ -50,16 +56,6 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 - Saving a character whose name changed asks whether to overwrite or save as a new character.
 - Hint: an empty translated name shows the original name as is.
 - Profile dialogs now use the app's own dark dialogs.
-
-### 2.0.0 - 2026-11-29
-
-- Interface language: English or Korean. Asked once on first run, before setup; changeable in Settings > Features (applies after restart).
-- Setup now starts with "What will you translate?" (General, Visual novel, Other) and applies the matching instruction preset right away.
-- Work profiles (optional tab): each work keeps its own preset, extra instructions, glossary, region, style, languages and character dictionary. Pick a profile and save to switch everything at once.
-- Character dictionary: per-character original name, translated name and a voice sheet. Jot down rough notes and "Tidy with AI" turns them into a sheet; lines are then translated in that character's voice when the speaker is visible. Name pairs are added to the glossary automatically.
-- Features tab in Settings: turn optional tabs on or off. Choosing the Visual novel preset offers to turn on Work profiles, once.
-- Terms of Use added (TERMS.md), linked from setup and from Settings > Hotkeys & app.
-- Result cache now also keys on the character dictionary.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->

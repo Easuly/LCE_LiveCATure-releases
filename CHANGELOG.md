@@ -2,6 +2,12 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 2.2.1 - 2026-11-29
+
+- Import from address: for Fandom and other MediaWiki sites the app now asks the wiki's own API for the pages in its Characters category instead of loading the web page, which those sites refuse (HTTP 403).
+- New "Import from copied text": copy a character page in your browser (Ctrl+A, Ctrl+C) and the AI fills the character list from the clipboard. Works for sites that block the app.
+- A blocked site now shows what to do next instead of a raw error.
+
 ## 2.2.0 - 2026-11-29
 
 - Settings is now one screen with no tabs: Basic is open, and Engine, Hotkeys & app, Advanced and Features are collapsible sections that expand in place. The window scrolls when several are open.
