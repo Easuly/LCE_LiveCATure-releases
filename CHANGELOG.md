@@ -2,6 +2,10 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 1.8.1 - 2026-11-29
+
+- Visual novel preset rewritten for localization-quality output: lines should sound like real people talking, with free translation of intent and subtext, and idioms, jokes and wordplay replaced by expressions that land the same way in the target language. Distinct, consistent character voices.
+
 ## 1.8.0 - 2026-11-29
 
 - The preset glossary block now follows the target language automatically: it is added when the target becomes Korean and removed when it becomes another language, whether the language is changed in Settings or in the main window. Edits inside the block are kept as long as the block stays.
