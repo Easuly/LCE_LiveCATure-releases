@@ -31,6 +31,12 @@ LiveCATure is a small Windows app that translates whatever text is inside a regi
 <!-- whatsnew:start -->
 ## What's new
 
+### 1.7.9 - 2026-11-29
+
+- Instruction presets in Settings > Glossary & instructions: General, Visual novel, Game (UI/RPG), Film & TV subtitles, Novel, Manga, Chat & streams, Documents & technical.
+- Each preset adds content-specific translation instructions; your own extra instructions are appended to it.
+- Picking a preset fills the glossary with matching default terms (Korean target only) in a marked block. Your own glossary lines are kept.
+
 ### 1.7.8 - 2026-11-29
 
 - After a self-update, LiveCATure asks Windows to refresh its icon cache so a changed app icon shows up without a restart.
@@ -39,11 +45,6 @@ LiveCATure is a small Windows app that translates whatever text is inside a regi
 
 - Quick translate: the previously set region box is hidden while the quick-translate result is on screen, and comes back when the result is closed.
 - Starting live translation closes a leftover quick-translate result.
-
-### 1.7.6 - 2026-11-29
-
-- Added this changelog. Release notes on GitHub are now generated from it, in English.
-- README: added a "What's new" section that links here.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->
