@@ -13,6 +13,13 @@
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-2b2f3a?style=flat-square" alt="Windows 10 / 11">
 </p>
 
+<p align="center">
+  <img src="screens/main.png" width="49%" alt="Main screen: quick translate, start/stop, region, and recent translations">
+  <img src="screens/settings.png" width="49%" alt="Settings: nine tiles, three per row">
+</p>
+
+<p align="center"><sub>Main screen and Settings (Dark theme, Acrylic style). Rendered from the app's own UI with sample text.</sub></p>
+
 ---
 
 ## In short
@@ -33,6 +40,11 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 <!-- whatsnew:start -->
 ## What's new
 
+### 3.1.2 - 2026-11-29
+
+- All nine Settings tiles now fit on one screen without scrolling.
+- README shows the main screen and Settings.
+
 ### 3.1.1 - 2026-11-29
 
 - Fixed the Engine and Glossary tiles in Settings not opening.
@@ -45,11 +57,6 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 - Theme, window style and UI language now apply as soon as you save, without a restart.
 - A small splash shows while the window loads. If the new window cannot start, the classic window opens instead.
 - Still classic windows for now: one-click install and sign-in for engines, connection test, work profiles and the character dictionary, the result popup and the region box.
-
-### 3.0.2 - 2026-11-29
-
-- When the new settings screen cannot open, the status line now says why, and the full error goes to error.log.
-- Scroll bars are hidden everywhere; the mouse wheel still scrolls.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->

@@ -2,6 +2,11 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 3.1.2 - 2026-11-29
+
+- All nine Settings tiles now fit on one screen without scrolling.
+- README shows the main screen and Settings.
+
 ## 3.1.1 - 2026-11-29
 
 - Fixed the Engine and Glossary tiles in Settings not opening.
