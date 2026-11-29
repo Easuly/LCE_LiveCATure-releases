@@ -31,6 +31,11 @@ LiveCATure is a small Windows app that translates whatever text is inside a regi
 <!-- whatsnew:start -->
 ## What's new
 
+### 1.7.7 - 2026-11-29
+
+- Quick translate: the previously set region box is hidden while the quick-translate result is on screen, and comes back when the result is closed.
+- Starting live translation closes a leftover quick-translate result.
+
 ### 1.7.6 - 2026-11-29
 
 - Added this changelog. Release notes on GitHub are now generated from it, in English.
@@ -42,10 +47,6 @@ LiveCATure is a small Windows app that translates whatever text is inside a regi
 - Fixed: the acrylic backdrop was recomputed on every streamed text chunk during live translation. It is now refreshed at most every 0.6 s.
 - Fixed: a heavy window-style check ran on every resize event of the main window.
 - Fixed: double-clicking the retranslate button closed the result popup when "click to close" was off.
-
-### 1.7.4 - 2026-11-29
-
-- Main window can no longer be maximized (button, title-bar double-click and Win+Up).
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->

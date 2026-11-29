@@ -2,6 +2,11 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 1.7.7 - 2026-11-29
+
+- Quick translate: the previously set region box is hidden while the quick-translate result is on screen, and comes back when the result is closed.
+- Starting live translation closes a leftover quick-translate result.
+
 ## 1.7.6 - 2026-11-29
 
 - Added this changelog. Release notes on GitHub are now generated from it, in English.
