@@ -33,6 +33,10 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 <!-- whatsnew:start -->
 ## What's new
 
+### 3.1.1 - 2026-11-29
+
+- Fixed the Engine and Glossary tiles in Settings not opening.
+
 ### 3.1.0 - 2026-11-29
 
 - The whole app window is now drawn with web technology, not only Settings: the main screen, Settings and the first-run setup share one window with the same Glass / Acrylic / Solid look and the three themes.
@@ -46,12 +50,6 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 
 - When the new settings screen cannot open, the status line now says why, and the full error goes to error.log.
 - Scroll bars are hidden everywhere; the mouse wheel still scrolls.
-
-### 3.0.1 - 2026-11-29
-
-- The new settings screen now reads the screen at its real resolution, so the Glass and Acrylic backdrop lines up on displays scaled above 100%.
-- Values the settings page sends back are checked more strictly before they are saved.
-- build.bat bundles the new settings screen as well.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->

@@ -2,6 +2,10 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 3.1.1 - 2026-11-29
+
+- Fixed the Engine and Glossary tiles in Settings not opening.
+
 ## 3.1.0 - 2026-11-29
 
 - The whole app window is now drawn with web technology, not only Settings: the main screen, Settings and the first-run setup share one window with the same Glass / Acrylic / Solid look and the three themes.
