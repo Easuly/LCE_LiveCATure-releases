@@ -2,6 +2,11 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 3.2.2 - 2026-11-30
+
+- Character dictionary: characters can be imported from VNDB (vndb.org) through its official API. Paste a VNDB visual novel or character link in "Import from address", or search by title; title search now tries VNDB first and Wikipedia second.
+- Spoiler-marked text and traits on VNDB are left out of the import.
+
 ## 3.2.1 - 2026-11-29
 
 - Fixed the app window freezing ("Not responding"): the window is no longer driven from a background thread, the backdrop is no longer re-positioned on every frame, and the desktop snapshot is skipped for the Solid style.

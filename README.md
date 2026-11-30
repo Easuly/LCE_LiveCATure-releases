@@ -40,6 +40,11 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 <!-- whatsnew:start -->
 ## What's new
 
+### 3.2.2 - 2026-11-30
+
+- Character dictionary: characters can be imported from VNDB (vndb.org) through its official API. Paste a VNDB visual novel or character link in "Import from address", or search by title; title search now tries VNDB first and Wikipedia second.
+- Spoiler-marked text and traits on VNDB are left out of the import.
+
 ### 3.2.1 - 2026-11-29
 
 - Fixed the app window freezing ("Not responding"): the window is no longer driven from a background thread, the backdrop is no longer re-positioned on every frame, and the desktop snapshot is skipped for the Solid style.
@@ -51,10 +56,6 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 - Bold and italic text on screen is carried over to the translation. Turn it off under Settings > Text > "Follow bold and italic".
 - The leftover `LiveCATure.exe.old` from an update is now removed reliably (the app keeps retrying for two minutes after start instead of trying once).
 - History, copy and the log file always get plain text without style marks.
-
-### 3.1.3 - 2026-11-29
-
-- The progress screen is back in the new window: it shows while a new version downloads and while the first-run setup installs the local engine and model, with a cancel button for the install.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->
