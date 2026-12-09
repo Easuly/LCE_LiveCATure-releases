@@ -29,6 +29,7 @@ LiveCATure is a small Windows app that translates whatever text is inside a regi
 - **One click**: press the hotkey, drag a box, the translation appears next to it.
 - **Live mode**: keep watching a region and translate again whenever the text changes.
 - **Your choice of engine**: a local AI model that runs on your PC, your own Claude / ChatGPT / Gemini account, or an API key.
+  - **My Account engines are experimental and off by default**: they may violate each service's terms and can get your account restricted or suspended, and they do not support live translation.
 - **No installer**: a single `.exe` that updates itself on launch.
 
 **[Download the latest LiveCATure.exe](https://github.com/Easuly/LCE_LiveCATure-releases/releases/latest)**
@@ -40,6 +41,16 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 <!-- whatsnew:start -->
 ## What's new
 
+### 3.3.0 - 2026-12-09
+
+Safety measures for the "My Account" engines (Claude Code, Codex CLI and Gemini CLI sign-in). Local AI and API key engines are unchanged.
+
+- Live translation (Start) is disabled while a My Account engine is selected, with the reason shown. Switching to a My Account engine while live translation is running stops it and shows the same notice.
+- Quick translate, retranslate and one-shot translate have a 3-second cooldown on My Account engines; a request during the cooldown shows the time left.
+- My Account engines are now an experimental option, off by default, and hidden from the engine list and first-run setup until turned on under Settings > Engine.
+- Connecting a My Account engine shows an account-risk warning every time and needs the checkbox ticked before Connect is enabled. Existing users of these engines are asked once on the next start; declining switches the engine to Local AI.
+- README: account-risk and no-live-translation notes added to the engine tables.
+
 ### 3.2.2 - 2026-11-30
 
 - Character dictionary: characters can be imported from VNDB (vndb.org) through its official API. Paste a VNDB visual novel or character link in "Import from address", or search by title; title search now tries VNDB first and Wikipedia second.
@@ -49,13 +60,6 @@ By using LiveCATure you agree to the [Terms of Use](TERMS.md). The interface is 
 
 - Fixed the app window freezing ("Not responding"): the window is no longer driven from a background thread, the backdrop is no longer re-positioned on every frame, and the desktop snapshot is skipped for the Solid style.
 - The classic main window is never shown any more. If the app window closes unexpectedly it restarts by itself; the "Use the new screens" switch is gone.
-
-### 3.2.0 - 2026-11-29
-
-- Visual novel preset: the speaker's name is read apart from the dialogue and shown on its own line above it, in the accent color.
-- Bold and italic text on screen is carried over to the translation. Turn it off under Settings > Text > "Follow bold and italic".
-- The leftover `LiveCATure.exe.old` from an update is now removed reliably (the app keeps retrying for two minutes after start instead of trying once).
-- History, copy and the log file always get plain text without style marks.
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 <!-- whatsnew:end -->
@@ -91,7 +95,7 @@ Full history: [CHANGELOG.md](CHANGELOG.md)
 | 종류 | 설명 |
 |---|---|
 | 로컬 AI | PC에서 직접 돌아갑니다. 무료이고 화면이 밖으로 나가지 않습니다. 앱이 필요한 엔진과 모델을 직접 받습니다 (⚡ 원클릭 설치). 그래픽카드가 좋을수록 빠릅니다. |
-| 내 계정 | 쓰고 있는 Claude, ChatGPT, Gemini 구독을 연결합니다. |
+| 내 계정 (실험적) | 쓰고 있는 Claude, ChatGPT, Gemini 구독을 연결합니다. **각 서비스 약관에 어긋날 수 있어 계정이 제한·정지될 위험이 있고, 실시간 번역은 지원하지 않습니다** (기본 꺼짐). |
 | API 키 | Anthropic, OpenAI, Google의 API 키를 넣습니다. 모델별 1회 예상 비용을 보여 줍니다. |
 
 ## 기능

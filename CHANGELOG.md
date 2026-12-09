@@ -2,6 +2,16 @@
 
 All notable changes to LiveCATure. Newest first.
 
+## 3.3.0 - 2026-12-09
+
+Safety measures for the "My Account" engines (Claude Code, Codex CLI and Gemini CLI sign-in). Local AI and API key engines are unchanged.
+
+- Live translation (Start) is disabled while a My Account engine is selected, with the reason shown. Switching to a My Account engine while live translation is running stops it and shows the same notice.
+- Quick translate, retranslate and one-shot translate have a 3-second cooldown on My Account engines; a request during the cooldown shows the time left.
+- My Account engines are now an experimental option, off by default, and hidden from the engine list and first-run setup until turned on under Settings > Engine.
+- Connecting a My Account engine shows an account-risk warning every time and needs the checkbox ticked before Connect is enabled. Existing users of these engines are asked once on the next start; declining switches the engine to Local AI.
+- README: account-risk and no-live-translation notes added to the engine tables.
+
 ## 3.2.2 - 2026-11-30
 
 - Character dictionary: characters can be imported from VNDB (vndb.org) through its official API. Paste a VNDB visual novel or character link in "Import from address", or search by title; title search now tries VNDB first and Wikipedia second.
